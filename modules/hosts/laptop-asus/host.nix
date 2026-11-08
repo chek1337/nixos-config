@@ -8,6 +8,7 @@ let
     "homestation"
     "networking"
     "asus-laptop-hardware"
+    "nvidia-patchelf-fix"
     "touchpad"
     "remote-access"
     "eltex-proxy-aliases"

@@ -6,7 +6,7 @@
         EDITOR = "nvim";
         VISUAL = "nvim";
         TERMINAL = "kitty";
-        BROWSER = "qutebrowser";
+        BROWSER = "yandex-browser-stable";
         # Чужие сборки Python (uv, python-build-standalone) не находят системные
         # CA-сертификаты NixOS сами — отдаём им bundle из nixpkgs.
         SSL_CERT_FILE = "${pkgs.cacert}/etc/ssl/certs/ca-bundle.crt";
@@ -16,9 +16,9 @@
         enable = true;
         defaultApplications = {
           # Browser
-          "text/html" = "org.qutebrowser.qutebrowser.desktop";
-          "x-scheme-handler/http" = "org.qutebrowser.qutebrowser.desktop";
-          "x-scheme-handler/https" = "org.qutebrowser.qutebrowser.desktop";
+          "text/html" = "yandex-browser.desktop";
+          "x-scheme-handler/http" = "yandex-browser.desktop";
+          "x-scheme-handler/https" = "yandex-browser.desktop";
 
           # Mail
           "x-scheme-handler/mailto" = "thunderbird.desktop";

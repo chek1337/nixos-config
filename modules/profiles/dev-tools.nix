@@ -6,6 +6,7 @@ let
     "claude-code"
     "claude-squad"
     "codex"
+    "agent-shims"
     # "herdr"
     "opencode"
     "gemini-cli"

@@ -3,9 +3,9 @@ let
   inherit (config.flake.lib) nixosMod hmMod;
   modules = [
     "workstation"
-    "gaming"
-    "waydroid"
-    "winboat"
+    # "gaming"
+    # "waydroid"
+    # "winboat"
     "home-extras"
   ];
 in

@@ -16,7 +16,7 @@ let
     "wine"
     "vial"
     "impression"
-    "anydesk"
+    # "anydesk"
     "localsend"
     # "zoom"
     # "hibiki"

@@ -163,6 +163,33 @@ just check                        # nix flake check
 just iso <host>                   # Build offline installation ISO
 ```
 
+## Manual sleep control
+
+On desktop hosts, sleep can be blocked without sudo:
+
+```bash
+sleep-off                 # Block sleep while away or running a long task
+sleep-on                  # Allow sleep again (does not suspend immediately)
+sleep-status              # Show whether the manual block is active
+sleep-toggle              # Toggle the block
+```
+
+`Super+Shift+P` toggles the same block in Niri and shows a notification.
+The commands are aliases for `sleep-control off|on|status|toggle`; the latter
+also works in scripts. The `keep-awake.service` user service holds a systemd
+sleep/idle inhibitor and stays running after the terminal closes. It is not
+started automatically after reboot and stops when the graphical session ends.
+Other idle actions (such as screen locking or monitor power saving) depend on
+whether the idle manager respects the inhibitor.
+
+`sleep-on` only removes this manual block; other applications may hold their
+own inhibitors. If sleep targets were previously masked manually, remove those
+masks separately:
+
+```bash
+sudo systemctl unmask --runtime sleep.target suspend.target hibernate.target hybrid-sleep.target
+```
+
 ## Standalone Packages
 
 This flake also exposes standalone packages/apps that can be used outside this NixOS configuration:

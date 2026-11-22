@@ -148,6 +148,7 @@
             Mod+Shift+E     { quit; }
             Ctrl+Alt+Delete { quit; }
             Mod+Alt+P     { power-off-monitors; }
+            Mod+Shift+P repeat=false hotkey-overlay-title="Блокировка сна" { spawn "sleep-control" "toggle"; }
 
             ${extraBindLines}
         }

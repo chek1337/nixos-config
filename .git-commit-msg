@@ -1,1 +1,1 @@
-feat(cli-tools): install Proton Pass CLI
+fix(proton-pass-cli): use desktop Secret Service keyring

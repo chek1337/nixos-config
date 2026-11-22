@@ -36,6 +36,7 @@ let
     "whois"
     "curl"
     "httpie"
+    "proton-pass-cli"
     "wget"
     "socat"
     "sshuttle"

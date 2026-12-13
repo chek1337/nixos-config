@@ -3,17 +3,10 @@ let
   inherit (config.flake.lib) nixosMod hmMod;
   modules = [
     "direnv"
-    "claude-code"
     "claude-squad"
-    "codex"
     "agent-shims"
     # "herdr"
-    "opencode"
-    "gemini-cli"
     "hermes"
-    "kimi-code"
-    "openspec"
-    "pi-coding-agent"
     "python-dev"
     # "ollama"
   ];
